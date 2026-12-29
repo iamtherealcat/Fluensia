@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="framework">
+      <UniqueIdentifier>{F1D06573-95C4-53EB-8C99-3E792A8F7A70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data">
+      <UniqueIdentifier>{0B408543-F224-5835-A8A4-D91FB1C60F65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\fonts">
+      <UniqueIdentifier>{5114C70C-9033-521F-B76B-3ED026E41FC8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\models">
+      <UniqueIdentifier>{1347A77E-9ACB-5795-9A43-2C288CBCE9A3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\movements">
+      <UniqueIdentifier>{EB20E277-85B4-506E-B3E3-5639486D9B67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\pictures">
+      <UniqueIdentifier>{40429448-E0E4-5386-BA26-E09F63B686D3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\posters">
+      <UniqueIdentifier>{F4E272DF-AB83-5011-9351-6ABEC215E9C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\shaders">
+      <UniqueIdentifier>{F34CF655-146F-5438-8D29-D7D54BCA9153}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\headers">
+      <UniqueIdentifier>{0CAA0E25-9610-5688-AE01-B37CA354CC82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers">
+      <UniqueIdentifier>{45AB7443-564F-5B3A-8577-C4B79BFB9DB9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\settings">
+      <UniqueIdentifier>{7EFD3BEE-CE8E-53D9-AE83-59FD5F188E1D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\tests">
+      <UniqueIdentifier>{365C2626-22FD-59EA-B465-E4EE4FE2A9B0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\widgets">
+      <UniqueIdentifier>{72224425-E6AA-5553-97EE-6D596BF1D7FD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty">
+      <UniqueIdentifier>{7410CDCC-B60A-5CED-BBB8-ADA92785CE57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui">
+      <UniqueIdentifier>{74FE8FB3-271B-5865-B707-D97CC3EAF824}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\CMakeLists.txt" />
+    <None Include="..\LICENSES.md" />
+    <None Include="..\README.md" />
+    <None Include="..\build.ps1" />
+    <None Include="data\app.ico">
+      <Filter>framework\data</Filter>
+    </None>
+    <None Include="data\fonts\Manrope-OFL.txt">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Manrope500.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Manrope600.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Manrope700.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Manrope800.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Mono500.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Mono600.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\RobotoMono-OFL.txt">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\models\agents.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\ak.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\butterfly.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\chain.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\charm_crystal.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\charm_key.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\charm_lantern.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\charm_robot.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\dragon.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\falchion.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\idle.rezc">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\karambit.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\m4.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\m4long.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\m60.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\michelle.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\mint.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\miyu.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\mp9.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\operator.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\robot.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_arms.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_aug.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_awm.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_bayonet.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_bizon.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_bowie.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_classic.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_cz75.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_deagle.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_duals.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_famas.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_fiveseven.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_flip.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_g3sg1.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_galil.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_glock.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_gut.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_huntsman.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_kukri.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_m9.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_mac10.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_mag7.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_mp5.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_mp7.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_navaja.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_nova.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_p2000.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_p250.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_p90.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_r8.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_sawedoff.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_scar20.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_sg553.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_tec9.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_ump45.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_xm1014.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\skins_zeus.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\soldier.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\ssg.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\stance.rezc">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\usp.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\models\xbot.rezm">
+      <Filter>framework\data\models</Filter>
+    </None>
+    <None Include="data\movements\skins_awm_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_awm_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_butterfly_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_butterfly_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_deagle_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_deagle_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_falchion_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_falchion_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_galil_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_galil_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_glock_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_glock_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_ump45_come.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\movements\skins_ump45_show.rezc">
+      <Filter>framework\data\movements</Filter>
+    </None>
+    <None Include="data\pictures\agent_arno.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_blackwolf.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_crasswater.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_darryl.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_fbi.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_kev.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_mangos.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_miami.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_michelle.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_mint.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_miyu.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_rezan.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_robot.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_romanov.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_sally.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_soldier.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_voltzmann.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\agent_xbot.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\avatar.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\balisong.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\balisong_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\brass.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\brass_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\dusk.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\dusk_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\forest.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\forest_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_amphibious.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_black_tie.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_crimson_kimono.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_crimson_weave.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_diamondback.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_emerald_web.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_fade.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_imperial_plaid.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_king_snake.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_lunar_weave.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_marble_fade.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_omega.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_pandoras_box.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_racing_green.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_snow_leopard.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\gloves_vice.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\himito.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\himito_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\isadora.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\isadora_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\karambit.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\karambit_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\karambits.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\karambits_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\kayn.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\kayn_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\magical.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\magical_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_ancient.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_anubis.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_dust.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_inferno.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_italy.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_mirage.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_nuke.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_office.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_overpass.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_train.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\map_vertigo.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\night_dress.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\night_dress_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\north.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\north_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\pistol.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\pistol_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\plain_boy.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\plain_boy_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\purple_music.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\purple_music_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\sticker_fish.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\sticker_graffiti.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\sticker_mushroom.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\sticker_paper.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\sticker_pyramid.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\techno.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\techno_ground.jpg">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\theme_day.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\theme_mono.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\theme_night.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\pictures\theme_sunset.png">
+      <Filter>framework\data\pictures</Filter>
+    </None>
+    <None Include="data\posters\clean.jpg">
+      <Filter>framework\data\posters</Filter>
+    </None>
+    <None Include="data\posters\heroes.jpg">
+      <Filter>framework\data\posters</Filter>
+    </None>
+    <None Include="data\posters\mechanic.jpg">
+      <Filter>framework\data\posters</Filter>
+    </None>
+    <None Include="data\posters\soldier.jpg">
+      <Filter>framework\data\posters</Filter>
+    </None>
+    <None Include="data\posters\stranger.jpg">
+      <Filter>framework\data\posters</Filter>
+    </None>
+    <None Include="data\posters\timer.jpg">
+      <Filter>framework\data\posters</Filter>
+    </None>
+    <None Include="data\shaders\agent_card.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\bubbles.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\figure.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\launcher_fog.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\launcher_game.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\launcher_glass.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\launcher_poster.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\map.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\pane_glass.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\picker.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\points.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\skins_arms.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\skins_card.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\skins_finish.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\skins_sticker.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\sky_clouds.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\squares.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\workshop_frost.hlsl">
+      <Filter>framework\data\shaders</Filter>
+    </None>
+    <None Include="settings\Project.props">
+      <Filter>framework\settings</Filter>
+    </None>
+    <None Include="tests\pictures.play">
+      <Filter>framework\tests</Filter>
+    </None>
+    <None Include="tests\reference.play">
+      <Filter>framework\tests</Filter>
+    </None>
+    <None Include="..\thirdparty\imgui\LICENSE.txt">
+      <Filter>thirdparty\imgui</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\app.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\launcher.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\menu.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\pages.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\pictures.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\posters.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\skins.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\sky.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="data\workshop.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\launcher_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\pages_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\posters_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\skins_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\sky_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="data\workshop_ids.h">
+      <Filter>framework\data</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\account.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\arrival.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\base.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\canvas.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\clouds.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\configs.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\controls.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\faces.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\figure.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\finder.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\finish.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\games.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\gpu.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\hands.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\help.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\host.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\hud.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\icons.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\kern.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\launcher.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\launcher_controls.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\launcher_icons.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\menu.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\pane.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\picker.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\pictures.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\players.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\posters.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\quick.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\renderer.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\rows.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\scene.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\settings.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\shape.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\sheet.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\signin.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\skins.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\skins_gallery.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\skins_parts.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\skins_places.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\skins_shapes.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\sky.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\updates.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\workshop.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\workshop_parts.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\world.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\content.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\layout.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\look.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\motion.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\options.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\plural.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\skins.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\skins_layout.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\words.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\workshop_content.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\workshop_motion.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\account.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\canvas.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\clouds.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\clouds_data.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\configs.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\figure.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\finder.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\finish.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\games.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\gpu.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\hands.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\help.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\host.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\hud.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\kern.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\launcher.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\options.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\pane.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\pictures.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\players.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\posters.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\quick.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\scene.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\settings.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\shape.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\signin.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\skin_editor.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\skins_gallery.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\skins_parts.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\sky.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\updates.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\workshop.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\world.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\content.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\look.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\menu_words.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\skins.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\words.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="settings\workshop_content.cpp">
+      <Filter>framework\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\controls.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\faces.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\launcher_controls.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\picker.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\rows.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="widgets\workshop_parts.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

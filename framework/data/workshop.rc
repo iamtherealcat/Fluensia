@@ -1,0 +1,3 @@
+#include "workshop_ids.h"
+SHADER_BUBBLES RCDATA "shaders/bubbles.hlsl"
+SHADER_WORKSHOP_FROST RCDATA "shaders/workshop_frost.hlsl"

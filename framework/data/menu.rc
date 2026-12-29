@@ -1,0 +1,7 @@
+#include "ids.h"
+FONT_500 RCDATA "fonts/Manrope500.ttf"
+FONT_600 RCDATA "fonts/Manrope600.ttf"
+FONT_700 RCDATA "fonts/Manrope700.ttf"
+FONT_800 RCDATA "fonts/Manrope800.ttf"
+SHADER_PICKER RCDATA "shaders/picker.hlsl"
+SHADER_SQUARES RCDATA "shaders/squares.hlsl"

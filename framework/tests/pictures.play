@@ -1,0 +1,21 @@
+# The pictures of the README, 1728 x 1080, without a window:
+#   Fluensia.exe --play framework/tests/pictures.play --out docs --frames 120,330,520,760 --size 1728x1080 --nopointer
+0 cmd sky outside 1
+0 cmd skins loaded 1
+0 move 5 5
+130 cmd menu
+140 cmd page 11 0
+180 move 5 5
+200 move 900 250
+210 down
+213 up
+220 move 900 250
+235 move 760 337
+245 down
+248 up
+250 move 760 337
+265 move 5 5
+270 cmd page 0 0
+340 cmd page 7 0
+540 cmd sky choose 2
+545 cmd page 3 0

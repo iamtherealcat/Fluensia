@@ -1,0 +1,7 @@
+#include "launcher_ids.h"
+FONT_MONO RCDATA "fonts/Mono500.ttf"
+FONT_MONO_600 RCDATA "fonts/Mono600.ttf"
+SHADER_GAME RCDATA "shaders/launcher_game.hlsl"
+SHADER_FOG RCDATA "shaders/launcher_fog.hlsl"
+SHADER_POSTER RCDATA "shaders/launcher_poster.hlsl"
+SHADER_GLASS RCDATA "shaders/launcher_glass.hlsl"

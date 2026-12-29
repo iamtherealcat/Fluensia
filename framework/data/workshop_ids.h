@@ -1,0 +1,3 @@
+#pragma once
+#define SHADER_BUBBLES 3000
+#define SHADER_WORKSHOP_FROST 3001

@@ -1,0 +1,7 @@
+#include "posters_ids.h"
+POSTER_SOLDIER RCDATA "posters/soldier.jpg"
+POSTER_MECHANIC RCDATA "posters/mechanic.jpg"
+POSTER_HEROES RCDATA "posters/heroes.jpg"
+POSTER_STRANGER RCDATA "posters/stranger.jpg"
+WIDE_SCREEN RCDATA "posters/clean.jpg"
+WIDE_TIMER RCDATA "posters/timer.jpg"

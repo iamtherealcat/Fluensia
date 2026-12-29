@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A2FDBAB1-FE33-53F7-90B2-9992F2B30691}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Fluensia</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Fluensia</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\CMakeLists.txt" />
+    <None Include="..\LICENSES.md" />
+    <None Include="..\README.md" />
+    <None Include="..\build.ps1" />
+    <None Include="data\app.ico" />
+    <None Include="data\fonts\Manrope-OFL.txt" />
+    <None Include="data\fonts\Manrope500.ttf" />
+    <None Include="data\fonts\Manrope600.ttf" />
+    <None Include="data\fonts\Manrope700.ttf" />
+    <None Include="data\fonts\Manrope800.ttf" />
+    <None Include="data\fonts\Mono500.ttf" />
+    <None Include="data\fonts\Mono600.ttf" />
+    <None Include="data\fonts\RobotoMono-OFL.txt" />
+    <None Include="data\models\agents.rezm" />
+    <None Include="data\models\ak.rezm" />
+    <None Include="data\models\butterfly.rezm" />
+    <None Include="data\models\chain.rezm" />
+    <None Include="data\models\charm_crystal.rezm" />
+    <None Include="data\models\charm_key.rezm" />
+    <None Include="data\models\charm_lantern.rezm" />
+    <None Include="data\models\charm_robot.rezm" />
+    <None Include="data\models\dragon.rezm" />
+    <None Include="data\models\falchion.rezm" />
+    <None Include="data\models\idle.rezc" />
+    <None Include="data\models\karambit.rezm" />
+    <None Include="data\models\m4.rezm" />
+    <None Include="data\models\m4long.rezm" />
+    <None Include="data\models\m60.rezm" />
+    <None Include="data\models\michelle.rezm" />
+    <None Include="data\models\mint.rezm" />
+    <None Include="data\models\miyu.rezm" />
+    <None Include="data\models\mp9.rezm" />
+    <None Include="data\models\operator.rezm" />
+    <None Include="data\models\robot.rezm" />
+    <None Include="data\models\skins_arms.rezm" />
+    <None Include="data\models\skins_aug.rezm" />
+    <None Include="data\models\skins_awm.rezm" />
+    <None Include="data\models\skins_bayonet.rezm" />
+    <None Include="data\models\skins_bizon.rezm" />
+    <None Include="data\models\skins_bowie.rezm" />
+    <None Include="data\models\skins_classic.rezm" />
+    <None Include="data\models\skins_cz75.rezm" />
+    <None Include="data\models\skins_deagle.rezm" />
+    <None Include="data\models\skins_duals.rezm" />
+    <None Include="data\models\skins_famas.rezm" />
+    <None Include="data\models\skins_fiveseven.rezm" />
+    <None Include="data\models\skins_flip.rezm" />
+    <None Include="data\models\skins_g3sg1.rezm" />
+    <None Include="data\models\skins_galil.rezm" />
+    <None Include="data\models\skins_glock.rezm" />
+    <None Include="data\models\skins_gut.rezm" />
+    <None Include="data\models\skins_huntsman.rezm" />
+    <None Include="data\models\skins_kukri.rezm" />
+    <None Include="data\models\skins_m9.rezm" />
+    <None Include="data\models\skins_mac10.rezm" />
+    <None Include="data\models\skins_mag7.rezm" />
+    <None Include="data\models\skins_mp5.rezm" />
+    <None Include="data\models\skins_mp7.rezm" />
+    <None Include="data\models\skins_navaja.rezm" />
+    <None Include="data\models\skins_nova.rezm" />
+    <None Include="data\models\skins_p2000.rezm" />
+    <None Include="data\models\skins_p250.rezm" />
+    <None Include="data\models\skins_p90.rezm" />
+    <None Include="data\models\skins_r8.rezm" />
+    <None Include="data\models\skins_sawedoff.rezm" />
+    <None Include="data\models\skins_scar20.rezm" />
+    <None Include="data\models\skins_sg553.rezm" />
+    <None Include="data\models\skins_tec9.rezm" />
+    <None Include="data\models\skins_ump45.rezm" />
+    <None Include="data\models\skins_xm1014.rezm" />
+    <None Include="data\models\skins_zeus.rezm" />
+    <None Include="data\models\soldier.rezm" />
+    <None Include="data\models\ssg.rezm" />
+    <None Include="data\models\stance.rezc" />
+    <None Include="data\models\usp.rezm" />
+    <None Include="data\models\xbot.rezm" />
+    <None Include="data\movements\skins_awm_come.rezc" />
+    <None Include="data\movements\skins_awm_show.rezc" />
+    <None Include="data\movements\skins_butterfly_come.rezc" />
+    <None Include="data\movements\skins_butterfly_show.rezc" />
+    <None Include="data\movements\skins_deagle_come.rezc" />
+    <None Include="data\movements\skins_deagle_show.rezc" />
+    <None Include="data\movements\skins_falchion_come.rezc" />
+    <None Include="data\movements\skins_falchion_show.rezc" />
+    <None Include="data\movements\skins_galil_come.rezc" />
+    <None Include="data\movements\skins_galil_show.rezc" />
+    <None Include="data\movements\skins_glock_come.rezc" />
+    <None Include="data\movements\skins_glock_show.rezc" />
+    <None Include="data\movements\skins_ump45_come.rezc" />
+    <None Include="data\movements\skins_ump45_show.rezc" />
+    <None Include="data\pictures\agent_arno.png" />
+    <None Include="data\pictures\agent_blackwolf.png" />
+    <None Include="data\pictures\agent_crasswater.png" />
+    <None Include="data\pictures\agent_darryl.png" />
+    <None Include="data\pictures\agent_fbi.png" />
+    <None Include="data\pictures\agent_kev.png" />
+    <None Include="data\pictures\agent_mangos.png" />
+    <None Include="data\pictures\agent_miami.png" />
+    <None Include="data\pictures\agent_michelle.png" />
+    <None Include="data\pictures\agent_mint.png" />
+    <None Include="data\pictures\agent_miyu.png" />
+    <None Include="data\pictures\agent_rezan.png" />
+    <None Include="data\pictures\agent_robot.png" />
+    <None Include="data\pictures\agent_romanov.png" />
+    <None Include="data\pictures\agent_sally.png" />
+    <None Include="data\pictures\agent_soldier.png" />
+    <None Include="data\pictures\agent_voltzmann.png" />
+    <None Include="data\pictures\agent_xbot.png" />
+    <None Include="data\pictures\avatar.jpg" />
+    <None Include="data\pictures\balisong.jpg" />
+    <None Include="data\pictures\balisong_ground.jpg" />
+    <None Include="data\pictures\brass.jpg" />
+    <None Include="data\pictures\brass_ground.jpg" />
+    <None Include="data\pictures\dusk.jpg" />
+    <None Include="data\pictures\dusk_ground.jpg" />
+    <None Include="data\pictures\forest.jpg" />
+    <None Include="data\pictures\forest_ground.jpg" />
+    <None Include="data\pictures\gloves_amphibious.png" />
+    <None Include="data\pictures\gloves_black_tie.png" />
+    <None Include="data\pictures\gloves_crimson_kimono.png" />
+    <None Include="data\pictures\gloves_crimson_weave.png" />
+    <None Include="data\pictures\gloves_diamondback.png" />
+    <None Include="data\pictures\gloves_emerald_web.png" />
+    <None Include="data\pictures\gloves_fade.png" />
+    <None Include="data\pictures\gloves_imperial_plaid.png" />
+    <None Include="data\pictures\gloves_king_snake.png" />
+    <None Include="data\pictures\gloves_lunar_weave.png" />
+    <None Include="data\pictures\gloves_marble_fade.png" />
+    <None Include="data\pictures\gloves_omega.png" />
+    <None Include="data\pictures\gloves_pandoras_box.png" />
+    <None Include="data\pictures\gloves_racing_green.png" />
+    <None Include="data\pictures\gloves_snow_leopard.png" />
+    <None Include="data\pictures\gloves_vice.png" />
+    <None Include="data\pictures\himito.jpg" />
+    <None Include="data\pictures\himito_ground.jpg" />
+    <None Include="data\pictures\isadora.jpg" />
+    <None Include="data\pictures\isadora_ground.jpg" />
+    <None Include="data\pictures\karambit.jpg" />
+    <None Include="data\pictures\karambit_ground.jpg" />
+    <None Include="data\pictures\karambits.jpg" />
+    <None Include="data\pictures\karambits_ground.jpg" />
+    <None Include="data\pictures\kayn.jpg" />
+    <None Include="data\pictures\kayn_ground.jpg" />
+    <None Include="data\pictures\magical.jpg" />
+    <None Include="data\pictures\magical_ground.jpg" />
+    <None Include="data\pictures\map_ancient.jpg" />
+    <None Include="data\pictures\map_anubis.jpg" />
+    <None Include="data\pictures\map_dust.jpg" />
+    <None Include="data\pictures\map_inferno.jpg" />
+    <None Include="data\pictures\map_italy.jpg" />
+    <None Include="data\pictures\map_mirage.jpg" />
+    <None Include="data\pictures\map_nuke.jpg" />
+    <None Include="data\pictures\map_office.jpg" />
+    <None Include="data\pictures\map_overpass.jpg" />
+    <None Include="data\pictures\map_train.jpg" />
+    <None Include="data\pictures\map_vertigo.jpg" />
+    <None Include="data\pictures\night_dress.jpg" />
+    <None Include="data\pictures\night_dress_ground.jpg" />
+    <None Include="data\pictures\north.jpg" />
+    <None Include="data\pictures\north_ground.jpg" />
+    <None Include="data\pictures\pistol.jpg" />
+    <None Include="data\pictures\pistol_ground.jpg" />
+    <None Include="data\pictures\plain_boy.jpg" />
+    <None Include="data\pictures\plain_boy_ground.jpg" />
+    <None Include="data\pictures\purple_music.jpg" />
+    <None Include="data\pictures\purple_music_ground.jpg" />
+    <None Include="data\pictures\sticker_fish.png" />
+    <None Include="data\pictures\sticker_graffiti.png" />
+    <None Include="data\pictures\sticker_mushroom.png" />
+    <None Include="data\pictures\sticker_paper.png" />
+    <None Include="data\pictures\sticker_pyramid.png" />
+    <None Include="data\pictures\techno.jpg" />
+    <None Include="data\pictures\techno_ground.jpg" />
+    <None Include="data\pictures\theme_day.png" />
+    <None Include="data\pictures\theme_mono.png" />
+    <None Include="data\pictures\theme_night.png" />
+    <None Include="data\pictures\theme_sunset.png" />
+    <None Include="data\posters\clean.jpg" />
+    <None Include="data\posters\heroes.jpg" />
+    <None Include="data\posters\mechanic.jpg" />
+    <None Include="data\posters\soldier.jpg" />
+    <None Include="data\posters\stranger.jpg" />
+    <None Include="data\posters\timer.jpg" />
+    <None Include="data\shaders\agent_card.hlsl" />
+    <None Include="data\shaders\bubbles.hlsl" />
+    <None Include="data\shaders\figure.hlsl" />
+    <None Include="data\shaders\launcher_fog.hlsl" />
+    <None Include="data\shaders\launcher_game.hlsl" />
+    <None Include="data\shaders\launcher_glass.hlsl" />
+    <None Include="data\shaders\launcher_poster.hlsl" />
+    <None Include="data\shaders\map.hlsl" />
+    <None Include="data\shaders\pane_glass.hlsl" />
+    <None Include="data\shaders\picker.hlsl" />
+    <None Include="data\shaders\points.hlsl" />
+    <None Include="data\shaders\skins_arms.hlsl" />
+    <None Include="data\shaders\skins_card.hlsl" />
+    <None Include="data\shaders\skins_finish.hlsl" />
+    <None Include="data\shaders\skins_sticker.hlsl" />
+    <None Include="data\shaders\sky_clouds.hlsl" />
+    <None Include="data\shaders\squares.hlsl" />
+    <None Include="data\shaders\workshop_frost.hlsl" />
+    <None Include="settings\Project.props" />
+    <None Include="tests\pictures.play" />
+    <None Include="tests\reference.play" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\app.rc" />
+    <ResourceCompile Include="data\launcher.rc" />
+    <ResourceCompile Include="data\menu.rc" />
+    <ResourceCompile Include="data\pages.rc" />
+    <ResourceCompile Include="data\pictures.rc" />
+    <ResourceCompile Include="data\posters.rc" />
+    <ResourceCompile Include="data\skins.rc" />
+    <ResourceCompile Include="data\sky.rc" />
+    <ResourceCompile Include="data\workshop.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h" />
+    <ClInclude Include="data\launcher_ids.h" />
+    <ClInclude Include="data\pages_ids.h" />
+    <ClInclude Include="data\posters_ids.h" />
+    <ClInclude Include="data\skins_ids.h" />
+    <ClInclude Include="data\sky_ids.h" />
+    <ClInclude Include="data\workshop_ids.h" />
+    <ClInclude Include="headers\account.hpp" />
+    <ClInclude Include="headers\arrival.hpp" />
+    <ClInclude Include="headers\base.hpp" />
+    <ClInclude Include="headers\canvas.hpp" />
+    <ClInclude Include="headers\clouds.hpp" />
+    <ClInclude Include="headers\configs.hpp" />
+    <ClInclude Include="headers\controls.hpp" />
+    <ClInclude Include="headers\faces.hpp" />
+    <ClInclude Include="headers\figure.hpp" />
+    <ClInclude Include="headers\finder.hpp" />
+    <ClInclude Include="headers\finish.hpp" />
+    <ClInclude Include="headers\games.hpp" />
+    <ClInclude Include="headers\gpu.hpp" />
+    <ClInclude Include="headers\hands.hpp" />
+    <ClInclude Include="headers\help.hpp" />
+    <ClInclude Include="headers\host.hpp" />
+    <ClInclude Include="headers\hud.hpp" />
+    <ClInclude Include="headers\icons.hpp" />
+    <ClInclude Include="headers\kern.hpp" />
+    <ClInclude Include="headers\launcher.hpp" />
+    <ClInclude Include="headers\launcher_controls.hpp" />
+    <ClInclude Include="headers\launcher_icons.hpp" />
+    <ClInclude Include="headers\menu.hpp" />
+    <ClInclude Include="headers\pane.hpp" />
+    <ClInclude Include="headers\picker.hpp" />
+    <ClInclude Include="headers\pictures.hpp" />
+    <ClInclude Include="headers\players.hpp" />
+    <ClInclude Include="headers\posters.hpp" />
+    <ClInclude Include="headers\quick.hpp" />
+    <ClInclude Include="headers\renderer.hpp" />
+    <ClInclude Include="headers\rows.hpp" />
+    <ClInclude Include="headers\scene.hpp" />
+    <ClInclude Include="headers\settings.hpp" />
+    <ClInclude Include="headers\shape.hpp" />
+    <ClInclude Include="headers\sheet.hpp" />
+    <ClInclude Include="headers\signin.hpp" />
+    <ClInclude Include="headers\skins.hpp" />
+    <ClInclude Include="headers\skins_gallery.hpp" />
+    <ClInclude Include="headers\skins_parts.hpp" />
+    <ClInclude Include="headers\skins_places.hpp" />
+    <ClInclude Include="headers\skins_shapes.hpp" />
+    <ClInclude Include="headers\sky.hpp" />
+    <ClInclude Include="headers\updates.hpp" />
+    <ClInclude Include="headers\workshop.hpp" />
+    <ClInclude Include="headers\workshop_parts.hpp" />
+    <ClInclude Include="headers\world.hpp" />
+    <ClInclude Include="settings\content.hpp" />
+    <ClInclude Include="settings\layout.hpp" />
+    <ClInclude Include="settings\look.hpp" />
+    <ClInclude Include="settings\motion.hpp" />
+    <ClInclude Include="settings\options.hpp" />
+    <ClInclude Include="settings\plural.hpp" />
+    <ClInclude Include="settings\skins.hpp" />
+    <ClInclude Include="settings\skins_layout.hpp" />
+    <ClInclude Include="settings\words.hpp" />
+    <ClInclude Include="settings\workshop_content.hpp" />
+    <ClInclude Include="settings\workshop_motion.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\account.cpp" />
+    <ClCompile Include="helpers\canvas.cpp" />
+    <ClCompile Include="helpers\clouds.cpp" />
+    <ClCompile Include="helpers\clouds_data.cpp" />
+    <ClCompile Include="helpers\configs.cpp" />
+    <ClCompile Include="helpers\figure.cpp" />
+    <ClCompile Include="helpers\finder.cpp" />
+    <ClCompile Include="helpers\finish.cpp" />
+    <ClCompile Include="helpers\games.cpp" />
+    <ClCompile Include="helpers\gpu.cpp" />
+    <ClCompile Include="helpers\hands.cpp" />
+    <ClCompile Include="helpers\help.cpp" />
+    <ClCompile Include="helpers\host.cpp" />
+    <ClCompile Include="helpers\hud.cpp" />
+    <ClCompile Include="helpers\kern.cpp" />
+    <ClCompile Include="helpers\launcher.cpp" />
+    <ClCompile Include="helpers\options.cpp" />
+    <ClCompile Include="helpers\pane.cpp" />
+    <ClCompile Include="helpers\pictures.cpp" />
+    <ClCompile Include="helpers\players.cpp" />
+    <ClCompile Include="helpers\posters.cpp" />
+    <ClCompile Include="helpers\quick.cpp" />
+    <ClCompile Include="helpers\scene.cpp" />
+    <ClCompile Include="helpers\settings.cpp" />
+    <ClCompile Include="helpers\shape.cpp" />
+    <ClCompile Include="helpers\signin.cpp" />
+    <ClCompile Include="helpers\skin_editor.cpp" />
+    <ClCompile Include="helpers\skins_gallery.cpp" />
+    <ClCompile Include="helpers\skins_parts.cpp" />
+    <ClCompile Include="helpers\sky.cpp" />
+    <ClCompile Include="helpers\updates.cpp" />
+    <ClCompile Include="helpers\workshop.cpp" />
+    <ClCompile Include="helpers\world.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="settings\content.cpp" />
+    <ClCompile Include="settings\look.cpp" />
+    <ClCompile Include="settings\menu_words.cpp" />
+    <ClCompile Include="settings\skins.cpp" />
+    <ClCompile Include="settings\words.cpp" />
+    <ClCompile Include="settings\workshop_content.cpp" />
+    <ClCompile Include="widgets\controls.cpp" />
+    <ClCompile Include="widgets\faces.cpp" />
+    <ClCompile Include="widgets\launcher_controls.cpp" />
+    <ClCompile Include="widgets\picker.cpp" />
+    <ClCompile Include="widgets\rows.cpp" />
+    <ClCompile Include="widgets\workshop_parts.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
