@@ -1,5 +1,7 @@
 # Fluensia Loader
 
+[**Watch the showcase on Streamable**](https://streamable.com/exjkla)
+
 ![Fluensia loader with a sign-in panel, game carousel and pixel clouds](docs/preview.jpg)
 
 This Dear ImGui loader pairs a glass sign-in panel with a carousel of game cards. Pixel clouds drift behind both windows. The launch animation leads into a twelve-page interface with four skies, eight accent colors and interactive 3D previews.
